@@ -108,3 +108,4 @@ weather-dashboard/
 - **CORS errors**: Make sure the `ALLOWED_ORIGINS` in your backend `.env` matches your frontend URL.
 - **API errors**: Ensure you have an active internet connection as the backend fetches weather data from external APIs.
 
+Sanjeev was here
